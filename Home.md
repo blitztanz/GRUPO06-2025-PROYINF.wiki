@@ -3,3 +3,5 @@
 Los elementos trabajados son los siguientes:
 
 * [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
+* [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+*
