@@ -1,19 +1,25 @@
 ## Actores relevantes
 
 1. Alumno  
-    * e  
+    * Realiza ensayos cronometrados.
+    * Consulta resultados y puntajes.
+    * Revisa ensayos pendientes asignados por el profesor.
 
 2. Profesor  
-    * d 
+    * Asigna ensayos a los alumnos.
+    * Accede a reportes de desempeño de alumnos y cursos.
+    * Gestiona preguntas y contenido del banco de ensayos.
 
-3. API de Instituciones Educativas  
-    * c  
+3. Corporación SIP
+    * Proporciona datos de nivel, curso y establecimiento de los alumnos.
+    * Permite integración con sistemas académicos.
 
 4. API de Google  
-    * b
+    * Facilita el login seguro de los usuarios.
 
 5. Visualizador de Reportes  
-    * a 
+    * Accede a reportes detallados sobre el desempeño de los alumnos.
+    * Filtra datos según criterios establecidos.
 
 ## Diagrama de contexto
 
