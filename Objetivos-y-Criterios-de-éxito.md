@@ -4,7 +4,7 @@ Desarrollar una plataforma interactiva para ensayos PAES con:
 
 1. Funcionalidades Principales:
 
-    * Crear una plataforma interactiva donde los alumnos puedan realizar ensayos cronometrados
+    * Crear una plataforma interactiva donde los alumnos puedan realizar ensayos cronometrados.
     * Calcular automáticamente el puntaje PAES basado en respuestas correctas/incorrectas.
     * Simular condiciones reales de la PAES (contador de tiempo y cantidad de preguntas).
     * Mostrar a los alumnos ensayos pendientes asignados por el profesor.
@@ -32,7 +32,7 @@ Los criterios de éxito serían:
 1. Criterios Técnicos:
 
     * Login con Google implementado y funcional en un 100%.
-    * Calculo de puntajes exacto al modelo DEMRE de la PAES.
+    * Cálculo de puntajes exacto al modelo DEMRE de la PAES.
     * Registro de actividad con logs de logins y respuestas almacenadas.
 
 2. Criterios de Datos:
