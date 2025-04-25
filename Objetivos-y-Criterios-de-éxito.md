@@ -1,46 +1,33 @@
 ## Objetivos:
 
-Desarrollar una plataforma interactiva para ensayos PAES con:
+1. **Desarrollar una plataforma interactiva para realizar ensayos cronometrados de la PAES**
 
-1. Funcionalidades Principales:
+    * Crear una plataforma en línea que permita a los alumnos realizar ensayos cronometrados que simulen las condiciones de la PAES, incluyendo el cálculo automático de puntajes y un sistema de gestión de tareas.
 
-    * Crear una plataforma interactiva donde los alumnos puedan realizar ensayos cronometrados.
-    * Calcular automáticamente el puntaje PAES basado en respuestas correctas/incorrectas.
-    * Simular condiciones reales de la PAES (contador de tiempo y cantidad de preguntas).
-    * Mostrar a los alumnos ensayos pendientes asignados por el profesor.
+2. **Implementar un sistema de gestión de usuarios seguro y accesible**
 
-2. Gestión de Usuarios:
+   * Establecer un sistema de autenticación con API de Google para un acceso rápido y seguro, diferenciando claramente los roles de alumnos, profesores y visualizadores de reportes.
 
-    * Login con API de Google para acceso rápido y seguro.
-    * Perfiles diferenciados entre alumnos, profesores y visualizador de reportes.
+3. **Optimizar la carga y clasificación de contenido educativo**
+ 
+   * Permitir la carga eficiente de preguntas en formatos texto o imagen, con una organización clara mediante etiquetas que clasifiquen por asignatura, dificultad y área de conocimiento.
 
-3. Contenido:
+4. **Integrar APIs externas de la institución**
 
-    * Permitir carga de preguntas en formato texto o imagen.
-    * Clasificación de preguntas por etiquetas (asignatura, dificultad y área de conocimiento).
-
-4. Integración de APIs externas:
-
-    * Utilizar APIs de la institución para obtener datos de nivel, curso y establecimiento.
-    * Permitir extracción de resultados vía API.
+   * Integrar con APIs institucionales para obtener datos de nivel, curso y establecimiento, y facilitar la extracción de resultados de manera automatizada y eficiente.
 
 
 ## Criterios de éxito:
 
-Los criterios de éxito serían:
+1. **Criterios Técnicos**  
+   - El login con Google funciona de manera óptima, sin fallos de acceso.
+   - El cálculo de puntajes PAES es exacto, siguiendo el modelo DEMRE.
+   - La plataforma registra de manera precisa la actividad de los usuarios, almacenando logs de logins y respuestas.
 
-1. Criterios Técnicos:
+2. **Criterios de Datos**  
+   - Los reportes para docentes muestran los resultados de los estudiantes por curso, con filtros avanzados para facilitar la visualización y análisis de datos.
+   - Se registra correctamente la información de las instituciones educacionales y los usuarios, asegurando datos completos y actualizados.
 
-    * Login con Google implementado y funcional en un 100%.
-    * Cálculo de puntajes exacto al modelo DEMRE de la PAES.
-    * Registro de actividad con logs de logins y respuestas almacenadas.
-
-2. Criterios de Datos:
-
-    * Reportes para docentes con visualización de resultados de cada alumno y curso con filtros.
-    * Registro de cada institución educacional y datos completos de usuarios.
-
-3. Criterio de APIs:
-
-    * APIs integradas funcionales y estables (Google y API de colegios).
-    * Extracción de datos funcional y operativa con API.
+3. **Criterios de Integración de APIs**  
+   - Las APIs de Google y de la institución están integradas de forma funcional y estable, sin interrupciones en su operación.
+   - La extracción de datos a través de las APIs se realiza de manera automática y precisa, permitiendo la actualización constante de los resultados.
