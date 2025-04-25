@@ -1,1 +1,8 @@
-Diagramas de secuencia
+Diagramas de secuencia:
+
+Diagrama Usuario:
+
+Diagrama Docente:
+
+Diagrama Visualizador:
+
