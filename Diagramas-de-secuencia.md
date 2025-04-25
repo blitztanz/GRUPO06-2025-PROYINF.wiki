@@ -1,5 +1,3 @@
-## Diagramas de secuencia
-
 ### Diagrama Usuario
 
 <img src="https://github.com/user-attachments/assets/2e2bfb90-f48f-4124-b1c5-42556ca08db7" alt="Usuario P1" width="700">
