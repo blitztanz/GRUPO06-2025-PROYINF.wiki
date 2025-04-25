@@ -1,4 +1,4 @@
-## Objetivos:
+## Objetivos
 
 1. **Desarrollar una plataforma interactiva para realizar ensayos cronometrados de la PAES**
 
@@ -17,7 +17,7 @@
    * Integrar con APIs institucionales para obtener datos de nivel, curso y establecimiento, y facilitar la extracción de resultados de manera automatizada y eficiente.
 
 
-## Criterios de éxito:
+## Criterios de éxito
 
 1. **Criterios Técnicos**  
    - El login con Google funciona de manera óptima, sin fallos de acceso.
