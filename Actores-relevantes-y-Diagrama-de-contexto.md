@@ -26,5 +26,6 @@
 
 Aquí se muestra el diagrama de contexto:
 
-![Diagrama de contexto](https://github.com/user-attachments/assets/2bbf82e3-9f9b-4e3c-bcdd-ed522c254a24)
+![Arqui inf f 245 P39](https://github.com/user-attachments/assets/ca69d299-c6a0-4958-9587-438d3a612a72)
+
 
