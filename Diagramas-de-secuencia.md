@@ -1,4 +1,4 @@
-## Diagramas de secuencia:
+## Diagramas de secuencia
 
 1. Diagrama Usuario:
 
