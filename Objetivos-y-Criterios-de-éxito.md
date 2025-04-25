@@ -10,7 +10,7 @@
 
 3. **Carga y clasificación de contenido**
  
-   * Permitir la subida de archivos de preguntas (texto o imágenes) sin fallos en el 98% de los casos y reducir el tiempo de carga de preguntas a menos de 5 segundos y asegurar que el 90% se clasifique correctamente por asignatura, dificultad y área.
+   * Permitir la subida de archivos de preguntas (texto o imágenes) sin fallos en el 98% de los casos, y asegurar que el 90% de las preguntas se clasifique correctamente por asignatura, dificultad y área.
 
 4. **APIs institución**
 
