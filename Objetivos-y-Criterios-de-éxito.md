@@ -2,19 +2,19 @@
 
 1. **Ensayos**
 
-    * Garantizar el cálculo automático de puntajes con un margen de error nulo y lograr que el 95% de los alumnos complete ensayos cronometrados sin errores de sistema ni interrupciones.
+    * Garantizar el cálculo automático de puntajes con un margen de error nulo y lograr que los alumnos completen ensayos cronometrados sin errores de sistema ni interrupciones.
 
 2. **Gestión de usuarios**
 
-   * Conseguir un acceso exitoso con API de Google en al menos el 98% de los intentos de login y asegurar la autenticación de usuarios el 90% de las veces, diferenciando correctamente alumnos, profesores y visualizadores.
+   * Conseguir un acceso exitoso con API de Google en los intentos de login y asegurar la autenticación de usuarios, diferenciando correctamente alumnos, profesores y visualizadores.
 
 3. **Carga y clasificación de contenido**
  
-   * Permitir la subida de archivos de preguntas (texto o imágenes) sin fallos en el 98% de los casos, y asegurar que el 90% de las preguntas se clasifique correctamente por asignatura, dificultad y área.
+   * Permitir la subida de archivos de preguntas (texto o imágenes) sin fallos, y asegurar que las preguntas se clasifiquen correctamente por asignatura, dificultad y área.
 
 4. **APIs institución**
 
-   * Permitir la extracción de resultados de alumnos descargable con éxito del 96% y lograr la sincronización automática de datos institucionales (nivel, curso, establecimiento).
+   * Permitir la extracción de resultados de alumnos descargable con éxito y lograr la sincronización automática de datos institucionales (nivel, curso, establecimiento).
 
 
 ## Criterios de éxito
