@@ -1,6 +1,6 @@
 ### Diagrama Alumno
+![diagrama-usuario](https://github.com/user-attachments/assets/cb0f5937-cde7-401c-bd02-e3b669a9fbfb)
 
-![diagrama-usuario](https://github.com/user-attachments/assets/9376be41-44e0-4cd6-bf31-76a95b435c8f)
 
 ### Diagrama Visualizador
 
