@@ -1,15 +1,16 @@
-### Diagrama Usuario
+### Diagrama Alumno
 
-<img src="https://github.com/user-attachments/assets/2e2bfb90-f48f-4124-b1c5-42556ca08db7" alt="Usuario P1" width="700">
-
+![diagrama-usuario](https://github.com/user-attachments/assets/9376be41-44e0-4cd6-bf31-76a95b435c8f)
 
 ### Diagrama Visualizador
 
-<img src="https://github.com/user-attachments/assets/c97c4c7b-4c84-4692-abea-f0b6aad06d5f" alt="Visualizador P2" width="700">
+![diagrama-visualizador](https://github.com/user-attachments/assets/2a544738-2447-4f92-b62e-a71071624859)
+
 
 ### Diagrama Docente
 
-<img src="https://github.com/user-attachments/assets/1d8ffd7b-8e2f-440d-961c-b6427114fce3" alt="Docente P3" width="700">
+![diagrama-docente](https://github.com/user-attachments/assets/7afee0c3-a147-4811-bb0b-722b3ca4f0e2)
+
 
 
 
