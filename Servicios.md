@@ -1,6 +1,6 @@
 APIs implementadas:
 
-Google e Institucionales
+APIs aún no implementadas (deberán implementarse a futuro):
 
 **API de Google:** Se trabajará con Google Workspace. La API se deberá implementar en la página de inicio, es decir, en Login.jsx. Se utilizará para controlar el acceso a la página, permitiéndoles el acceso sólo a aquellos que cuenten con una cuenta institucional.
 
