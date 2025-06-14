@@ -1,4 +1,4 @@
-APIs implementadas:
+APIs implementadas: estamos trabajando en el login con la API de Google, pero aún no lo tenemos listo.
 
 APIs aún no implementadas (deberán implementarse a futuro):
 
