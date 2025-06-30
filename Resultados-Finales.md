@@ -18,7 +18,8 @@ Se logró poner un temporizador en cada uno de los ensayos, que permite a los al
 
 ## Matriz de trazabilidad:
 
-tabla insertar
+![image](https://github.com/user-attachments/assets/1c52f433-34e8-4d0e-8d5b-de857aaa5f77)
+
 
 
 ## Reflexión final:
