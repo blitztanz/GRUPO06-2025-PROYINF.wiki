@@ -22,5 +22,9 @@ Se logró poner un temporizador en cada uno de los ensayos, que permite a los al
 
 ## Reflexión final:
 
-si
+Creemos, como grupo, que el proyecto sí fue un éxito, pues logramos cumplir con la mayoría de las funcionalidades que nos propusimos.
+
+Los principales factores que influyeron en el éxito son, que teníamos claro lo que debíamos hacer, gracias al apoyo representaban los hitos y que trabajamos todos en conjunto, con un mismo objetivo en común (que el proyecto fuera exitoso).
+
+## Link al video de la presentación:
 
