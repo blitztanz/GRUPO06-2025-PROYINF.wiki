@@ -12,6 +12,8 @@ Se logró que los docentes pudiesen ver los resultados de sus alumnos, relaciona
 
 Se logró que los visualizadores pudiesen ver los resultados de los alumnos, relacionado a la **H003**.
 
+Se logró poner un temporizador en cada uno de los ensayos, que permite a los alumnos tener una experiencia más cercana a la prueba.
+
 
 
 ## Matriz de trazabilidad:
