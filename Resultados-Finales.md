@@ -4,7 +4,7 @@ Se logró el acceso con la cuenta de Google, para los 3 grandes actores de nuest
 
 Se logró la funcionalidad de rendir ensayos como alumno.
 
-Se logró que los docentes pudiesen subir preguntas al banco de preguntas, además lograr que éstos pudiesen crear ensayos a partir del banco de preguntas. Se logró que las preguntas tuviesen materia y dificultad, y que los docentes las pudiesen filtrar por esos criterios.
+Se logró que los docentes pudiesen subir preguntas al banco de preguntas, además de lograr que éstos pudiesen crear ensayos a partir del banco de preguntas. Se logró que las preguntas tuviesen materia y dificultad, y que los docentes las pudiesen filtrar por esos criterios.
 
 Se logró que los alumnos pudiesen visualizar los resultados de sus ensayos, acceder a cada uno de ellos y ver qué preguntas tuvieron incorrectas.
 
