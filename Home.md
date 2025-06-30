@@ -1,6 +1,6 @@
 # Wiki Grupo 09
 
-## Los elementos trabajados son los siguientes:
+## Los elementos trabajados durante el proyecto son los siguientes:
 
 * [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
@@ -8,6 +8,6 @@
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
 
-## Los elementos trabajados son los siguientes:
+## Se presentan los resultados finales:
 
 * [Resultados Finales](Resultados-Finales)
