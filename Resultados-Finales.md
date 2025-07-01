@@ -28,4 +28,4 @@ Los principales factores que influyeron en el éxito son que teníamos claro lo 
 
 ## Link al video de la presentación:
 
-
+* [Video de resultados finales PROYINF](https://youtu.be/SasXkmcKAYw)
