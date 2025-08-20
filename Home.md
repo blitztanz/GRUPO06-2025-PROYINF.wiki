@@ -1,4 +1,4 @@
-# Wiki Grupo 09
+# Wiki Grupo 06
 
 ## Los elementos trabajados durante el proyecto son los siguientes:
 
