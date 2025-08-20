@@ -14,4 +14,6 @@
 
 ## Hitos 2025-2
 
-*Próximamente...*
+[Autoevaluación del proyecto](Autoevaluación-del-proyecto)
+
+[Análisis de riesgos](Análisis-de-riesgos)
