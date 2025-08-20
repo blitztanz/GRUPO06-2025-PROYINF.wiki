@@ -14,6 +14,8 @@
 
 * [Resultados Finales](Resultados-Finales)
 
+---
+
 ## Hitos 2025-2
 
 ### Los elementos trabajados durante el proyecto son los siguientes:
