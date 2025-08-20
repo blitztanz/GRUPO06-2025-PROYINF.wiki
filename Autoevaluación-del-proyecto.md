@@ -14,6 +14,8 @@
 |------------|-------------|----------|--------------|--------------------------|------------------|
 | - Stakeholder groups identified <br> - Key stakeholder groups represented  <br> - Responsibilities defined | - | - | - | - | - |
 
+---
+
 ### Solución
 
 #### Software System
@@ -24,12 +26,25 @@
 
 #### Requirements
 
+| Recognized | Represented | Involved | In Agreement | Satisfied for Deployment | Satisfied in Use |
+|------------|-------------|----------|--------------|--------------------------|------------------|
+| - Stakeholder groups identified <br> - Key stakeholder groups represented  <br> - Responsibilities defined | - | - | - | - | - |
+
+---
 
 ### Esfuerzo
 
 #### Way of Working
 
+| Recognized | Represented | Involved | In Agreement | Satisfied for Deployment | Satisfied in Use |
+|------------|-------------|----------|--------------|--------------------------|------------------|
+| - Stakeholder groups identified <br> - Key stakeholder groups represented  <br> - Responsibilities defined | - | - | - | - | - |
+
 #### Team
+
+| Recognized | Represented | Involved | In Agreement | Satisfied for Deployment | Satisfied in Use |
+|------------|-------------|----------|--------------|--------------------------|------------------|
+| - Stakeholder groups identified <br> - Key stakeholder groups represented  <br> - Responsibilities defined | - | - | - | - | - |
 
 ## Discusión de Alphas, auuuuuuuuuuuU 
 
