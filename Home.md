@@ -1,6 +1,8 @@
 # Wiki Grupo 06
 
-## Los elementos trabajados durante el proyecto son los siguientes:
+## Hitos 2025-1
+
+### Los elementos trabajados durante el proyecto son los siguientes:
 
 * [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
@@ -8,6 +10,10 @@
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
 
-## Se presentan los resultados finales:
+### Se presentan los resultados finales:
 
 * [Resultados Finales](Resultados-Finales)
+
+## Hitos 2025-2
+
+### Los elementos trabajados durante el proyecto son los siguientes:
