@@ -3,10 +3,10 @@
 ### Cliente
 
 #### Stakeholders
-Stakeholders
 
-| Stakeholders | [Actores](Actores-relevantes-y-Diagrama-de-contexto) | [Modelo de Dominio](Modelo-de-dominio) | [Diagramas](Diagramas-de-secuencia) | [Servicios](Servicios) | [Resultados](Resultados-Finales) |
-|---------------------------------------------|------------------------------------------------------|----------------------------------------|--------------------------------------|-------------------------|----------------------------------|
+| Recognized | Represented | Involved | In Agreement | Satisfied for Deployment | Satisfied in Use |
+|------------|-------------|----------|--------------|--------------------------|------------------|
+| - Stakeholder groups identified <br> - Key stakeholder groups represented  <br> - Responsibilities defined | - | - | - | - | - |
 
 
 ## Discusión de Alphas, auuuuuuuuuuuU 
