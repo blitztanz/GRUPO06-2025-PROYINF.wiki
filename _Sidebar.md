@@ -12,8 +12,6 @@
 
 [Resultados Finales](Resultados-Finales)
 
----
-
 ## Hitos 2025-2
 
 *Próximamente...*
