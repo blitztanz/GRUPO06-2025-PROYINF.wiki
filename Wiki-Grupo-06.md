@@ -1,5 +1,3 @@
-# Wiki Grupo 06
-
 ## Hitos 2025-1
 
 ### Los elementos trabajados durante el proyecto son los siguientes:
