@@ -1,6 +1,13 @@
 ## Autoevaluación del proyecto basada en la iniciativa **SEMAT**
 
-* Aquí va todo lo del semat, Cmath
+### Cliente
+
+#### Stakeholders
+Stakeholders
+
+| Stakeholders | [Actores](Actores-relevantes-y-Diagrama-de-contexto) | [Modelo de Dominio](Modelo-de-dominio) | [Diagramas](Diagramas-de-secuencia) | [Servicios](Servicios) | [Resultados](Resultados-Finales) |
+|---------------------------------------------|------------------------------------------------------|----------------------------------------|--------------------------------------|-------------------------|----------------------------------|
+
 
 ## Discusión de Alphas, auuuuuuuuuuuU 
 
