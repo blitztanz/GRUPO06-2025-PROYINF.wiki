@@ -11,3 +11,5 @@
 * No modificamos actores relevantes ni el diagrama de contexto.
 
 * Como no modificamos los actores ni el diagrama, creemos que no es necesario modificar el modelo de dominio, pues en éste ya hay un apartado que engloba los cambios que se han agregado respecto al manejo de la información (creemos que la clase "informe" resume bien el tema de los gráficos).
+
+## Proceso descrito por el cliente
