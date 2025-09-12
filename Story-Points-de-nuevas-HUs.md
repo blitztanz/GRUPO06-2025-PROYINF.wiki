@@ -1,7 +1,7 @@
-### Story points de nuevas HU usando el método de Planning Poker (de 007 a 011):
+### Story points de nuevas HU (de 007 a 011) usando el método de Planning Poker en una escala del 1-10:
 
-* **HU 007 (6 puntos):**
-Mediante el método de planning poker, llegamos a la conclusión de que esta historia de usuario tenía una dificultad de 6, en una escala del 1-10, ya que tenemos que crear una sección que tenga la lista del curso, habilitar la carga de datos desde BDD externas y luego hacer el tema de la sincronización con Classroom, por lo que decidimos que es bien difícil y requiere de harto tiempo.
+* **HU 007 (8 puntos):**
+Mediante el método de planning poker, llegamos a la conclusión de que esta historia de usuario tenía una dificultad de 8, ya que tenemos que crear una sección que tenga la lista del curso, habilitar la carga de datos desde BDD externas y luego hacer el tema de la sincronización con Classroom, por lo que decidimos que es bien difícil y requiere de harto tiempo.
 
 * **HU 008 (2 puntos):**
 Llegamos a la conclusión de que esta historia tenía una dificultad de 2, ya que es bastante sencillo hacer el gráfico con lo que ya tenemos implementado en relación a los ensayos y etiquetas de preguntas; tenemos todos los datos necesarios, sólo nos falta hacer el código para recopilarlos y clasificarlos en un gráfico.
