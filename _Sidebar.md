@@ -20,4 +20,4 @@
 
 [Story Points de nuevas HUs](Story-Points-de-nuevas-HUs)
 
-[Cambios en artefactos y proceso descrito por el cliente](Cambios-en-artefactos-y-proceso-descrito-por-el-cliente)
+[Cambios en artefactos y Proceso descrito por el cliente](Cambios-en-artefactos-y-proceso-descrito-por-el-cliente)
