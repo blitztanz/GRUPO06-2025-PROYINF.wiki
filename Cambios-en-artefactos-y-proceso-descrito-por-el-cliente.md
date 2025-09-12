@@ -14,4 +14,4 @@
 
 ## Proceso descrito por el cliente
 
-<img width="1920" height="1080" alt="wallhaven-483vq1_1920x1080" src="https://github.com/user-attachments/assets/e5db59ed-b036-4a09-a156-d68403d67eeb" />
+<img width="720" height="480" alt="wallhaven-483vq1_1920x1080" src="https://github.com/user-attachments/assets/e5db59ed-b036-4a09-a156-d68403d67eeb" />
