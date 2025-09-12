@@ -3,10 +3,11 @@
 1. **Ensayos**
 
     * Garantizar el cálculo automático de puntajes con un margen de error nulo y lograr que los alumnos completen ensayos cronometrados sin errores de sistema ni interrupciones.
+    * Permitir que los alumnos puedan practicar con las preguntas clasificadas como "libres".
 
 2. **Gestión de usuarios**
 
-   * Conseguir un acceso exitoso con API de Google en los intentos de login y asegurar la autenticación de usuarios, diferenciando correctamente alumnos, profesores y visualizadores.
+   * Asegurar la autenticación de usuarios, diferenciando correctamente alumnos, profesores y visualizadores.
 
 3. **Carga y clasificación de contenido**
  
@@ -15,6 +16,14 @@
 4. **APIs institución**
 
    * Permitir la extracción de resultados de alumnos descargable con éxito y lograr la sincronización automática de datos institucionales (nivel, curso, establecimiento).
+
+5. **Gestión de la información**
+   * Garantizar que tanto docentes como visualizadores de reportes tengan acceso a los gráficos correspondientes a etiquetas de preguntas y datos históricos.
+   * Asegurar la carga de datos abiertos desde el Mineduc.
+   * Asegurar la carga de resultados históricos (de ensayos realizados en otras plataformas) de la institución.
+
+6. **Sincronización**
+   * Asegurar la sincronización de las listas de cursos con Google Classroom.
 
 
 ## Criterios de éxito
