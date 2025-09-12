@@ -29,13 +29,16 @@
 ## Criterios de éxito
 
 1. **Criterios Técnicos**  
-   - El login con Google debe funcionar correctamente al menos el 98% de los intentos.
    - El cálculo de puntajes PAES es 100% exacto según el modelo DEMRE.
    - La plataforma registra de manera completa la actividad de los usuarios (logins, respuestas enviadas, ensayos respondidos, fechas de ensayos).
 
 2. **Criterios de Datos**  
    - Los reportes para docentes muestran los resultados de los estudiantes, con filtros de fecha, asignatura y nivel.
    - La información de los colegios y los usuarios se mantiene actualizada en el 90% de los registros.
+   - Los gráficos muestran información correcta, sin ningún tipo de error.
+   - La sincronización de las listas de curso con Classroom funciona al 100%
+   - La carga de datos desde el Mineduc es completamente funcional.
+ 
 
 3. **Criterios de Integración de APIs**  
    - Las APIs de Google y de la institución deben mantenerse operativas constantemente y responder en menos de 5 segundos (en al menos el 95% de los casos).
