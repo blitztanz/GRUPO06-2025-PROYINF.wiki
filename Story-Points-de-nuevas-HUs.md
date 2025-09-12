@@ -14,3 +14,7 @@ Llegamos a la conclusión de que esta historia tenía una dificultad de 3, ya qu
 
 * **HU 011 (5 puntos):**
 Llegamos a la conclusión de que esta historia tenía una dificultad de 5, ya que es medio trabajoso, pues tenemos que implementar nuevos filtros, nuevas páginas ("práctica", práctica por asignatura), implementar lo de responder las preguntas, etc.
+
+### Historia de usuario más relevante:
+
+* HOLA SI
