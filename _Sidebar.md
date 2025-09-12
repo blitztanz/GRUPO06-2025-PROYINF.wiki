@@ -18,4 +18,4 @@
 
 [Análisis de riesgos](Análisis-de-riesgos) 
 
-[Historia de usuario más relevante](Historia-de-usuario-más-relevante)
+[Story Points de nuevas HUs](Story-Points-de-nuevas-HUs)
