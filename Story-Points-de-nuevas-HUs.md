@@ -19,7 +19,7 @@ Llegamos a la conclusión de que esta historia tenía una dificultad de 5, ya qu
 
 * Creemos que la historia de usuario más relevante es la HU 009, pues es la que mejor ilustra el sentido de la página (que los alumnos se puedan preparar para la PAES, y gran parte de eso depende de si el docente puede corregir las debilidades de sus alumnos) y además de ella dependen las otras historias de usuario, como la 008 y la 010, pues sin los datos del porcentaje de preguntas correctas no podemos hacer los gráficos históricos.
 
-## Pasos para llevar a cabo la HU 009:
+### Pasos para llevar a cabo la HU 009:
 
 *Creación de la página asociada al botón "ver preguntas", que contenga todas las preguntas del ensayo.
 *Conectar la BDD de las preguntas con la de los alumnos que respondieron las preguntas del ensayo.
