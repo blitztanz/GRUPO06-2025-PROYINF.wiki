@@ -21,8 +21,8 @@ Llegamos a la conclusión de que esta historia tenía una dificultad de 5, ya qu
 
 ### Pasos para llevar a cabo la HU 009:
 
-* **Creación de la página asociada al botón "ver preguntas", que contenga todas las preguntas del ensayo.
-* **Conectar la BDD de las preguntas con la de los alumnos que respondieron las preguntas del ensayo.
-* **Calcular el porcentaje de respuestas correctas e incorrectas, basado en el punto anterior.
-* **Mostrar el porcentaje en cada pregunta del ensayo.
-* **Crear la página (a la que se redirige al pinchar cada uno de los porcentajes) que muestre qué alumnos respondieron correcta o incorrectamente.
+* **Creación** de la página asociada al botón "ver preguntas", que contenga todas las preguntas del ensayo.
+* **Conexión** de la BDD de las preguntas con la de los alumnos que respondieron las preguntas del ensayo.
+* **Cálculo** del porcentaje de respuestas correctas e incorrectas, basado en el punto anterior.
+* **Mostrar** el porcentaje en cada pregunta del ensayo.
+* **Crear** la página (a la que se redirige al pinchar cada uno de los porcentajes) que muestre qué alumnos respondieron correcta o incorrectamente.
