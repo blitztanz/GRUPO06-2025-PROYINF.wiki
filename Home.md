@@ -23,4 +23,4 @@
 * [Autoevaluación del proyecto](Autoevaluación-del-proyecto)
 * [Análisis de riesgos](Análisis-de-riesgos)
 * [Story Points de nuevas HUs](Story-Points-de-nuevas-HUs)
-* [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+* [Cambios en artefactos y proceso descrito por el cliente](Cambios-en-artefactos-y-proceso-descrito-por-el-cliente)
