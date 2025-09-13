@@ -15,3 +15,5 @@
 ## Proceso descrito por el cliente
 
 <img width="720" height="480" alt="wallhaven-483vq1_1920x1080" src="https://github.com/user-attachments/assets/e5db59ed-b036-4a09-a156-d68403d67eeb" />
+<img width="2048" height="1171" alt="ING_de_soft_P3" src="https://github.com/user-attachments/assets/83c44baf-15b7-45b7-8f96-c2e4701609ba" />
+
