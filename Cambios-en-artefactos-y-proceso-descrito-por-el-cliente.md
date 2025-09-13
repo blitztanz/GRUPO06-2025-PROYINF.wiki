@@ -14,5 +14,5 @@
 
 ## Proceso descrito por el cliente
 
-<img width="720" height="480" alt="ING_de_soft_P3" src="https://github.com/user-attachments/assets/83c44baf-15b7-45b7-8f96-c2e4701609ba" />
+<img width="1080" height="480" alt="ING_de_soft_P3" src="https://github.com/user-attachments/assets/83c44baf-15b7-45b7-8f96-c2e4701609ba" />
 
