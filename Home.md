@@ -2,7 +2,7 @@
 
 ## Hitos 2025-1
 
-### Los elementos trabajados durante el proyecto son los siguientes:
+### Los elementos trabajados durante esta etapa del proyecto son los siguientes:
 
 * [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
@@ -18,7 +18,7 @@
 
 ## Hitos 2025-2
 
-### Los elementos trabajados durante el proyecto son los siguientes:
+### Los elementos trabajados durante esta etapa del proyecto son los siguientes:
 
 * [Autoevaluación del proyecto](Autoevaluación-del-proyecto)
 * [Análisis de riesgos](Análisis-de-riesgos)
