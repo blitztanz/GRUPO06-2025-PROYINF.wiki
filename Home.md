@@ -27,3 +27,4 @@
 * [Pruebas unitarias](Pruebas-unitarias)
 * [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 * [Iteración de HUs](Iteración-de-HUs)
+* [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
