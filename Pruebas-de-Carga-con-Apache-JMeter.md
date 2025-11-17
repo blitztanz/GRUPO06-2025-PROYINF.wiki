@@ -15,3 +15,5 @@ Summary 80:
 <img width="1069" height="281" alt="image" src="https://github.com/user-attachments/assets/0729c38c-bdac-44cc-a62e-493c2fb7eb3a" />
 Gráfico:
 <img width="840" height="369" alt="image" src="https://github.com/user-attachments/assets/5e8a123f-95a4-462f-839d-4a05b199caac" />
+
+* Creemos que no se alcanzan los resultados esperados debido a la naturaleza del endpoint (que es asignarle un ensayo a un alumno, lo que implica SELECTs para verificar que exista el alumno, que exista el ensayo, y después modificar/insertar las filas ensayoID, alumnoID y fechaLimite). Las escrituras concurrentes bajo alta carga generan esperas por commit, lo que podría generar cuellos de botella como los que evidencian nuestras pruebas.
