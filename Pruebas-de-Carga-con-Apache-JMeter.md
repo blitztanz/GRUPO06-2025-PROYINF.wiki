@@ -3,7 +3,7 @@
 * El gráfico de response time de la prueba correspondiente a la HU002 se encuentra en: [loadtests](https://github.com/blitztanz/GRUPO06-2025-PROYINF/tree/main/loadtests)
 
 
-* Mediante pruebas sucesivas sobre el endpoint post/api/ensayos/asignar, logramos determinar que bombardear el endpoint durante 30 segundos falla desde los 80 usuarios en adelante. En los 50 y 75 el comportamiento es completamente normal, no se pasa del segundo de ejecución y los gráficos son estables. Desde los 80 usuarios empiezan los problemas (que en general son sólo de tiempo, pues el visualize tree report siempre sale bien).
+* Mediante pruebas sucesivas sobre el endpoint post/api/ensayos/asignar, logramos determinar que bombardear el endpoint durante 30 segundos falla desde los 80 usuarios en adelante. En los 50 y 75 el comportamiento es completamente normal, no se pasa del segundo de ejecución y los puntos del gráfico son estables (siguen una línea de tendencia clara). Desde los 80 usuarios empiezan los problemas (que en general son sólo de tiempo, pues el visualize tree report siempre sale bien).
 
 * Podemos observar, tanto en Summary como en Aggregate reports, que el tiempo de respuesta promedio es de 171 milisegundos, alcanzando un máximo de 1,6 segundos (que es donde falla). El 90% de las peticiones se demoró 262 ms o menos, sin embargo, se puede observar (en el percentil 99) que el 1% de las peticiones tomó más de 831 ms, lo que nos indica que hay "cuellos de botella" que se deben solucionar.
 
