@@ -1,1 +1,1 @@
-HOLA ACÁ LAS PRUBEAS; NO SÉ QUE SEAN THO
+Diseñamos 3 pruebas basadas en las HU de asignar ensayo, obtener porcentaje de respuestas correctas de un alumno, obtener alumnos que respondieron bien una pregunta específica.
