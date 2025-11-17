@@ -13,3 +13,12 @@
 <img width="1381" height="322" alt="image" src="https://github.com/user-attachments/assets/bf942f65-54a4-46e4-9fbe-84e06049b6e3" />
 
 * Podemos observar, tanto en Summary como en Aggregate reports, que el tiempo de respuesta promedio es de 96 milisegundos, alcanzando un máximo de 1,8 segundos (que es donde falla). El 90% de las peticiones se demoró 108 ms o menos, sin embargo, se puede observar (en el percentil 99) que el 1% de las peticiones tomó más de 683 ms, lo que nos indica que hay "cuellos de botella" que se deben solucionar.
+
+Aggregate:
+<img width="1080" height="305" alt="image" src="https://github.com/user-attachments/assets/1fcea08a-1c77-45e0-9c58-4268c66ac225" />
+
+Summary 80:
+
+<img width="1081" height="301" alt="image" src="https://github.com/user-attachments/assets/e2dfdeff-5991-40e3-b47c-3b5854d3ca0a" />
+Gráfico:
+<img width="840" height="369" alt="image" src="https://github.com/user-attachments/assets/1fc1fa66-5dd0-4c64-afd0-ed71045a4ce6" />
