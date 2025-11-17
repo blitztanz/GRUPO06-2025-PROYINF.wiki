@@ -13,8 +13,6 @@ Aggregate:
 Summary 80:
 
 <img width="1069" height="281" alt="image" src="https://github.com/user-attachments/assets/0729c38c-bdac-44cc-a62e-493c2fb7eb3a" />
-Gráfico:
-<img width="840" height="369" alt="image" src="https://github.com/user-attachments/assets/5e8a123f-95a4-462f-839d-4a05b199caac" />
 
 # Conclusiones:
 
