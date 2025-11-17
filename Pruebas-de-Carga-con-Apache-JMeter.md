@@ -1,1 +1,1 @@
-Diseñamos 3 pruebas basadas en las HU de: asignar ensayo (HU002), obtener porcentaje de respuestas correctas de un alumno (HU009), postear una pregunta (HU001)
+* Diseñamos 3 pruebas basadas en las HU de: asignar ensayo (HU002), obtener porcentaje de respuestas correctas de un alumno (HU009), postear una pregunta (HU001)
