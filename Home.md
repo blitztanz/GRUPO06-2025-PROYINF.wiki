@@ -30,3 +30,4 @@
 * [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
 * [Mejoramiento de HUs](Mejoramiento-de-HUs)
 * [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
+* [Reestimación de HUs](Reestimación-de-HUs)
