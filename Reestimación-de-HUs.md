@@ -9,7 +9,7 @@ Decidimos mantener la misma escala de Story Points, debido a que nos resulta có
 * **Estimación Original (Hito 2):** 8 puntos
 * **Nueva Estimación:** 8 puntos
 
-* **Justificación del cambio:** Mantenemos la misma estimación, porque entendemos que la dificultad es muy alta, al tener que modificar varios archivos, y es una funcionalidad muy importante del sistema, ya que para el cliente es necesario tener esta función en el software. En tiempo esta es muy costosa al tener que tratar con cuidado varios endpoints y archivos que debemos modificar.
+* **Justificación del cambio:** Mantenemos la misma estimación porque entendemos que la dificultad es muy alta, al tener que modificar varios archivos, y es una funcionalidad muy importante del sistema, ya que para el cliente es necesario tener esta función en el software. En tiempo esta es muy costosa al tener que tratar con cuidado varios endpoints y archivos que debemos modificar.
 
 ### HU 008 Gráficos de etiquetas
 
