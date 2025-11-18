@@ -1,6 +1,6 @@
 ## Escala de Story Points:
 
-Decidimos mantener la misma escala de Story Points, debido a que nos resulta cómoda la escala, ya que nos permite saber cuánto esfuerzo necesitamos para cada historia de usuario. Para nosotros, la escala del 1-11 es perfecta, esto gracias a que hay un equilibrio y es compacta, nos permite saber con precisión lo que queremos medir. No ocupamos una menor ya que sería difícil estimar en una escala con tan pocas posibilidades, ni una escala mayor debido al gran margen que genera.
+Decidimos mantener la misma escala de Story Points, debido a que nos resulta cómoda la escala, ya que nos permite saber cuánto esfuerzo necesitamos para cada historia de usuario. Para nosotros, la escala del 1-10 es perfecta, esto gracias a que hay un equilibrio y es compacta, nos permite saber con precisión lo que queremos medir. No ocupamos una menor ya que sería difícil estimar en una escala con tan pocas posibilidades, ni una escala mayor debido al gran margen de error que genera.
 
 ## Reestimación de HUs:
 
